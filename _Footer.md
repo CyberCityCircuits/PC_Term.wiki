@@ -1,1 +1,3 @@
-[DREAM-Enterprise Home Page](http://www.DREAM-Enterprise.com)
+<p align="center">
+<a href="http://www.DREAM-Enterprise.com">DREAM Enterprise Home Page</a>
+</p>
